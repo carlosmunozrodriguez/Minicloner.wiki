@@ -14,6 +14,6 @@ namespace Minicloner
 ```C#
     ICloner cloner = new Minicloner.Cloner();
     var sourceObject = ...; // any object goes here
-    var clonedObject = Minicloner.Clone(sourceObject);
+    var clonedObject = cloner.Clone(sourceObject);
 ```
     
