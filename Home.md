@@ -4,11 +4,11 @@ Minicloner will be a small library designed to deep copy complete object graphs 
 #Roadmap
 * Initial documentation and specification for the library
 * Alpha release
-  * Generic Clone<T>() method.
-  * Support any kind of value-type or reference-type strongly typed objects.
-  * Support for circular references.
-  * No support for dynamics in this release
-* Beta realease
-  * Support for dynamic objects
+  * [x] Generic Clone<T>() method.
+  * [x] Support any kind of value-type or reference-type strongly typed objects.
+  * [x] Support for circular references.
+  * [ ] Support for .NET Core (.netstandard 1.6)
+* Beta release
+  [] Support for dynamic objects
  
 
